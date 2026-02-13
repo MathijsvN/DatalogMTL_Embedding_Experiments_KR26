@@ -1,0 +1,567 @@
+@prefix : <http://example.org/> .
+@prefix math: <http://www.w3.org/2000/10/swap/math#> .
+:interval_0 :includes { :entity_139_0 :g1 :entity_30_0 } .
+:interval_0 :from 2.1409658539E10 ;
+      :to 2.1409658637E10 .
+
+
+:interval_1 :includes { :entity_835_0 :g1 :entity_897_0 } .
+:interval_1 :from 11.0 ;
+      :to 107.0 .
+
+
+:interval_2 :includes { :entity_666_0 :g1 :entity_415_0 } .
+:interval_2 :from 6.177901256E9 ;
+      :to 6.177901329E9 .
+
+
+:interval_3 :includes { :entity_935_0 :g1 :entity_251_0 } .
+:interval_3 :from 4.2694563755E10 ;
+      :to 4.2694563831E10 .
+
+
+:interval_4 :includes { :entity_695_0 :g1 :entity_180_0 } .
+:interval_4 :from 4.5879861635E10 ;
+      :to 4.5879861715E10 .
+
+
+:interval_5 :includes { :entity_700_0 :g1 :entity_345_0 } .
+:interval_5 :from 4.5633081776E10 ;
+      :to 4.563308186E10 .
+
+
+:interval_7 :includes { :entity_270_0 :g2 :entity_86_0 } .
+:interval_7 :from 3.5343654122E10 ;
+      :to 3.5343654209E10 .
+
+
+:interval_8 :includes { :entity_682_0 :g2 :entity_613_0 } .
+:interval_8 :from 5.0354068468E10 ;
+      :to 5.0354068536E10 .
+
+
+:interval_9 :includes { :entity_30_0 :g2 :entity_139_0 } .
+:interval_9 :from 2.1409658544E10 ;
+      :to 2.1409658632E10 .
+
+
+:interval_10 :includes { :entity_92_0 :g2 :entity_996_0 } .
+:interval_10 :from 4.8865700915E10 ;
+      :to 4.8865701E10 .
+
+
+:interval_11 :includes { :entity_862_0 :g2 :entity_649_0 } .
+:interval_11 :from 4.9372091287E10 ;
+      :to 4.9372091357E10 .
+
+
+:interval_12 :includes { :entity_814_0 :g2 :entity_803_0 } .
+:interval_12 :from 2.6714884069E10 ;
+      :to 2.6714884153E10 .
+
+
+:interval_13 :includes { :entity_251_0 :g2 :entity_935_0 } .
+:interval_13 :from 4.2694563739E10 ;
+      :to 4.2694563824E10 .
+
+
+:interval_14 :includes { :entity_897_0 :g2 :entity_835_0 } .
+:interval_14 :from 0.0 ;
+      :to 95.0 .
+
+
+:interval_15 :includes { :entity_781_0 :g2 :entity_323_0 } .
+:interval_15 :from 4.2736817557E10 ;
+      :to 4.273681764E10 .
+
+
+:interval_16 :includes { :entity_970_0 :g2 :entity_255_0 } .
+:interval_16 :from 3.5387858118E10 ;
+      :to 3.5387858198E10 .
+
+
+:interval_17 :includes { :entity_122_0 :g2 :entity_573_0 } .
+:interval_17 :from 6.886818527E9 ;
+      :to 6.886818617E9 .
+
+
+:interval_18 :includes { :entity_345_0 :g2 :entity_700_0 } .
+:interval_18 :from 4.5633081773E10 ;
+      :to 4.5633081866E10 .
+
+
+:interval_19 :includes { :entity_559_0 :g2 :entity_814_0 } .
+:interval_19 :from 3.2644207079E10 ;
+      :to 3.2644207187E10 .
+
+
+:interval_20 :includes { :entity_647_0 :g2 :entity_151_0 } .
+:interval_20 :from 2.665927171E10 ;
+      :to 2.6659271775E10 .
+
+
+:interval_21 :includes { :entity_415_0 :g2 :entity_666_0 } .
+:interval_21 :from 6.177901256E9 ;
+      :to 6.177901325E9 .
+
+
+:interval_23 :includes { :entity_613_0 :g3 :entity_682_0 } .
+:interval_23 :from 5.0354068449E10 ;
+      :to 5.0354068555E10 .
+
+
+:interval_24 :includes { :entity_151_0 :g3 :entity_647_0 } .
+:interval_24 :from 2.6659271707E10 ;
+      :to 2.6659271782E10 .
+
+
+:interval_25 :includes { :entity_139_0 :g3 :entity_30_0 } .
+:interval_25 :from 2.140965855E10 ;
+      :to 2.1409658648E10 .
+
+
+:interval_26 :includes { :entity_352_0 :g3 :entity_226_0 } .
+:interval_26 :from 9.52869352E9 ;
+      :to 9.528693623E9 .
+
+
+:interval_27 :includes { :entity_935_0 :g3 :entity_251_0 } .
+:interval_27 :from 4.2694563748E10 ;
+      :to 4.2694563846E10 .
+
+
+:interval_28 :includes { :entity_700_0 :g3 :entity_345_0 } .
+:interval_28 :from 4.5633081781E10 ;
+      :to 4.5633081874E10 .
+
+
+:interval_29 :includes { :entity_164_0 :g3 :entity_810_0 } .
+:interval_29 :from 2.7089919368E10 ;
+      :to 2.7089919449E10 .
+
+
+:interval_30 :includes { :entity_996_0 :g3 :entity_92_0 } .
+:interval_30 :from 4.8865700892E10 ;
+      :to 4.8865701001E10 .
+
+
+:interval_32 :includes { :entity_935_0 :g4 :entity_251_0 } .
+:interval_32 :from 4.2694563738E10 ;
+      :to 4.2694563842E10 .
+
+
+:interval_33 :includes { :entity_996_0 :g4 :entity_92_0 } .
+:interval_33 :from 4.8865700883E10 ;
+      :to 4.8865701013E10 .
+
+
+:interval_34 :includes { :entity_139_0 :g4 :entity_30_0 } .
+:interval_34 :from 2.1409658545E10 ;
+      :to 2.1409658645E10 .
+
+
+:interval_35 :includes { :entity_164_0 :g4 :entity_810_0 } .
+:interval_35 :from 2.7089919379E10 ;
+      :to 2.7089919446E10 .
+
+
+:interval_36 :includes { :entity_700_0 :g4 :entity_345_0 } .
+:interval_36 :from 4.5633081783E10 ;
+      :to 4.5633081878E10 .
+
+
+:interval_37 :includes { :entity_613_0 :g4 :entity_682_0 } .
+:interval_37 :from 5.0354068453E10 ;
+      :to 5.0354068557E10 .
+
+
+:interval_38 :includes { :entity_352_0 :g4 :entity_226_0 } .
+:interval_38 :from 9.528693517E9 ;
+      :to 9.52869362E9 .
+
+
+:interval_39 :includes { :entity_151_0 :g4 :entity_647_0 } .
+:interval_39 :from 2.6659271711E10 ;
+      :to 2.6659271783E10 .
+
+
+
+# Rule 1: g5(N0,N1) :- Diamondplus[0,3] g9(N0,N1).
+       {
+       
+        ?interval1 :includes { ?N0 :g9 ?N1 } .
+        ?interval1 :from ?start1 .
+        ?interval1 :to ?end1 .
+        (?start1 3) math:difference ?start1_star .
+        (?end1 0) math:difference ?end1_star .
+       
+        ( ?start1_star ) math:max ?start .
+        ( ?end1_star ) math:min ?end .
+       
+        (?end ?start) math:difference ?diff.
+        ?diff math:notLessThan 0 .
+       
+       }
+=>
+{
+ ?newInterval :includes { ?N0 :g5 ?N1 } ;
+ :from ?start ;
+ :to ?end .
+} .
+
+# Rule 2: g6(N0,N1) :- g9(N0,N1).
+       {
+        ?interval1 :includes { ?N0 :g9 ?N1 } .
+       }
+=>
+{
+ ?interval1 :includes { ?N0 :g6 ?N1 } .
+} .
+
+# Rule 3: g7(N0,N1) :- g3(N0,N1), g4(N0,N1).
+       {
+       
+        ?interval1 :includes { ?N0 :g3 ?N1 } .
+        ?interval1 :from ?start1 .
+        ?interval1 :to ?end1 .
+        (?start1 0) math:difference ?start1_star .
+        (?end1 0) math:difference ?end1_star .
+       
+        ?interval2 :includes { ?N0 :g4 ?N1 } .
+        ?interval2 :from ?start2 .
+        ?interval2 :to ?end2 .
+        (?start2 0) math:difference ?start2_star .
+        (?end2 0) math:difference ?end2_star .
+       
+        ( ?start1_star ?start2_star ) math:max ?start .
+        ( ?end1_star ?end2_star ) math:min ?end .
+       
+        (?end ?start) math:difference ?diff.
+        ?diff math:notLessThan 0 .
+       
+       }
+=>
+{
+ ?newInterval :includes { ?N0 :g7 ?N1 } ;
+ :from ?start ;
+ :to ?end .
+} .
+
+# Rule 4: g8(N0,N1) :- g1(N0,N1).
+       {
+        ?interval1 :includes { ?N0 :g1 ?N1 } .
+       }
+=>
+{
+ ?interval1 :includes { ?N0 :g8 ?N1 } .
+} .
+
+# Rule 5: g8(N0,N1) :- g7(N0,N1).
+       {
+        ?interval1 :includes { ?N0 :g7 ?N1 } .
+       }
+=>
+{
+ ?interval1 :includes { ?N0 :g8 ?N1 } .
+} .
+
+# Rule 6: g9(N0,N1) :- g11(N1,N0).
+       {
+        ?interval1 :includes { ?N1 :g11 ?N0 } .
+       }
+=>
+{
+ ?interval1 :includes { ?N0 :g9 ?N1 } .
+} .
+
+# Rule 7: g9(N0,N1) :- g8(N1,N0).
+       {
+        ?interval1 :includes { ?N1 :g8 ?N0 } .
+       }
+=>
+{
+ ?interval1 :includes { ?N0 :g9 ?N1 } .
+} .
+
+# Rule 8: g11(N0,N1) :- Boxminus[1,3] g2(N1,N0).
+       {
+       
+        ?interval1 :includes { ?N1 :g2 ?N0 } .
+        ?interval1 :from ?start1 .
+        ?interval1 :to ?end1 .
+        (?start1 3) math:sum ?start1_star .
+        (?end1 1) math:sum ?end1_star .
+       
+        ( ?start1_star ) math:max ?start .
+        ( ?end1_star ) math:min ?end .
+       
+        (?end ?start) math:difference ?diff.
+        ?diff math:notLessThan 0 .
+       
+       }
+=>
+{
+ ?newInterval :includes { ?N0 :g11 ?N1 } ;
+ :from ?start ;
+ :to ?end .
+} .
+
+# Coalescing rule for predicate g9
+       {
+       # first interval
+       ?interval1 :includes { ?s :g9 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g9 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g9 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g4
+       {
+       # first interval
+       ?interval1 :includes { ?s :g4 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g4 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g4 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g7
+       {
+       # first interval
+       ?interval1 :includes { ?s :g7 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g7 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g7 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g11
+       {
+       # first interval
+       ?interval1 :includes { ?s :g11 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g11 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g11 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g3
+       {
+       # first interval
+       ?interval1 :includes { ?s :g3 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g3 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g3 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g8
+       {
+       # first interval
+       ?interval1 :includes { ?s :g8 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g8 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g8 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g6
+       {
+       # first interval
+       ?interval1 :includes { ?s :g6 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g6 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g6 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g5
+       {
+       # first interval
+       ?interval1 :includes { ?s :g5 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g5 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g5 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g2
+       {
+       # first interval
+       ?interval1 :includes { ?s :g2 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g2 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g2 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g1
+       {
+       # first interval
+       ?interval1 :includes { ?s :g1 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g1 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g1 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .

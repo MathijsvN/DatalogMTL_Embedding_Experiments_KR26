@@ -1,0 +1,1167 @@
+@prefix : <http://example.org/> .
+@prefix math: <http://www.w3.org/2000/10/swap/math#> .
+:interval_0 :includes { :entity_261_0 :g1 :entity_177_0 } .
+:interval_0 :from 2.5961601096E10 ;
+      :to 2.5961601165E10 .
+
+
+:interval_1 :includes { :entity_662_0 :g1 :entity_208_0 } .
+:interval_1 :from 5.8132816761E10 ;
+      :to 5.813281683E10 .
+
+
+:interval_2 :includes { :entity_826_0 :g1 :entity_929_0 } .
+:interval_2 :from 6.0119563336E10 ;
+      :to 6.0119563431E10 .
+
+
+:interval_3 :includes { :entity_468_0 :g1 :entity_642_0 } .
+:interval_3 :from 2.6808583386E10 ;
+      :to 2.6808583446E10 .
+
+
+:interval_4 :includes { :entity_785_0 :g1 :entity_841_0 } .
+:interval_4 :from 4.1466371762E10 ;
+      :to 4.1466371881E10 .
+
+
+:interval_5 :includes { :entity_279_0 :g1 :entity_229_0 } .
+:interval_5 :from 5.2497988549E10 ;
+      :to 5.2497988639E10 .
+
+
+:interval_6 :includes { :entity_284_0 :g1 :entity_343_0 } .
+:interval_6 :from 5.106466027E10 ;
+      :to 5.1064660355E10 .
+
+
+:interval_7 :includes { :entity_185_0 :g1 :entity_371_0 } .
+:interval_7 :from 2.633786489E10 ;
+      :to 2.6337864955E10 .
+
+
+:interval_8 :includes { :entity_477_0 :g1 :entity_763_0 } .
+:interval_8 :from 1.7253640733E10 ;
+      :to 1.7253640783E10 .
+
+
+:interval_9 :includes { :entity_233_0 :g1 :entity_194_0 } .
+:interval_9 :from 3.1479593872E10 ;
+      :to 3.1479593925E10 .
+
+
+:interval_10 :includes { :entity_579_0 :g1 :entity_417_0 } .
+:interval_10 :from 8.068434509E9 ;
+      :to 8.068434608E9 .
+
+
+:interval_11 :includes { :entity_16_0 :g1 :entity_762_0 } .
+:interval_11 :from 3.5381138519E10 ;
+      :to 3.5381138576E10 .
+
+
+:interval_12 :includes { :entity_862_0 :g1 :entity_592_0 } .
+:interval_12 :from 1.8282537558E10 ;
+      :to 1.8282537626E10 .
+
+
+:interval_13 :includes { :entity_547_0 :g1 :entity_293_0 } .
+:interval_13 :from 3.9868338294E10 ;
+      :to 3.9868338368E10 .
+
+
+:interval_14 :includes { :entity_530_0 :g1 :entity_445_0 } .
+:interval_14 :from 4.4257666442E10 ;
+      :to 4.4257666529E10 .
+
+
+:interval_15 :includes { :entity_916_0 :g1 :entity_143_0 } .
+:interval_15 :from 3.3980774771E10 ;
+      :to 3.3980774849E10 .
+
+
+:interval_16 :includes { :entity_995_0 :g1 :entity_212_0 } .
+:interval_16 :from 2.4726007294E10 ;
+      :to 2.4726007356E10 .
+
+
+:interval_17 :includes { :entity_373_0 :g1 :entity_454_0 } .
+:interval_17 :from 2.957691052E9 ;
+      :to 2.957691126E9 .
+
+
+:interval_18 :includes { :entity_900_0 :g1 :entity_445_0 } .
+:interval_18 :from 2.6567632992E10 ;
+      :to 2.6567633087E10 .
+
+
+:interval_19 :includes { :entity_681_0 :g1 :entity_615_0 } .
+:interval_19 :from 4.7483377252E10 ;
+      :to 4.7483377345E10 .
+
+
+:interval_20 :includes { :entity_251_0 :g1 :entity_564_0 } .
+:interval_20 :from 1.2855731075E10 ;
+      :to 1.2855731161E10 .
+
+
+:interval_21 :includes { :entity_259_0 :g1 :entity_409_0 } .
+:interval_21 :from 0.0 ;
+      :to 72.0 .
+
+
+:interval_22 :includes { :entity_53_0 :g1 :entity_880_0 } .
+:interval_22 :from 3.5209128868E10 ;
+      :to 3.5209128981E10 .
+
+
+:interval_23 :includes { :entity_613_0 :g1 :entity_682_0 } .
+:interval_23 :from 5.1908754649E10 ;
+      :to 5.1908754739E10 .
+
+
+:interval_24 :includes { :entity_188_0 :g1 :entity_336_0 } .
+:interval_24 :from 1.2677449362E10 ;
+      :to 1.267744945E10 .
+
+
+:interval_25 :includes { :entity_531_0 :g1 :entity_740_0 } .
+:interval_25 :from 1.69964516E10 ;
+      :to 1.6996451671E10 .
+
+
+:interval_26 :includes { :entity_2_0 :g1 :entity_697_0 } .
+:interval_26 :from 4.2266523071E10 ;
+      :to 4.226652315E10 .
+
+
+:interval_27 :includes { :entity_272_0 :g1 :entity_397_0 } .
+:interval_27 :from 5.3305653173E10 ;
+      :to 5.3305653255E10 .
+
+
+:interval_28 :includes { :entity_323_0 :g1 :entity_781_0 } .
+:interval_28 :from 4.4291503736E10 ;
+      :to 4.4291503816E10 .
+
+
+:interval_29 :includes { :entity_833_0 :g1 :entity_563_0 } .
+:interval_29 :from 8.462415037E9 ;
+      :to 8.462415133E9 .
+
+
+:interval_30 :includes { :entity_438_0 :g1 :entity_854_0 } .
+:interval_30 :from 2.7831275805E10 ;
+      :to 2.7831275904E10 .
+
+
+:interval_31 :includes { :entity_101_0 :g1 :entity_52_0 } .
+:interval_31 :from 1.555639553E10 ;
+      :to 1.555639563E10 .
+
+
+:interval_32 :includes { :entity_286_0 :g1 :entity_931_0 } .
+:interval_32 :from 5.338775033E10 ;
+      :to 5.3387750429E10 .
+
+
+:interval_33 :includes { :entity_780_0 :g1 :entity_81_0 } .
+:interval_33 :from 2.5565985962E10 ;
+      :to 2.5565986059E10 .
+
+
+:interval_34 :includes { :entity_736_0 :g1 :entity_42_0 } .
+:interval_34 :from 2.9303699881E10 ;
+      :to 2.9303699948E10 .
+
+
+:interval_36 :includes { :entity_400_0 :g2 :entity_309_0 } .
+:interval_36 :from 3.688629184E9 ;
+      :to 3.688629264E9 .
+
+
+:interval_37 :includes { :entity_691_0 :g2 :entity_756_0 } .
+:interval_37 :from 6.011836925E10 ;
+      :to 6.0118369332E10 .
+
+
+:interval_38 :includes { :entity_757_0 :g2 :entity_830_0 } .
+:interval_38 :from 1.8141702655E10 ;
+      :to 1.8141702744E10 .
+
+
+:interval_39 :includes { :entity_226_0 :g2 :entity_352_0 } .
+:interval_39 :from 1.1083379704E10 ;
+      :to 1.1083379807E10 .
+
+
+:interval_40 :includes { :entity_345_0 :g2 :entity_700_0 } .
+:interval_40 :from 4.7187767931E10 ;
+      :to 4.7187768036E10 .
+
+
+:interval_41 :includes { :entity_847_0 :g2 :entity_524_0 } .
+:interval_41 :from 4.53671387E8 ;
+      :to 4.53671461E8 .
+
+
+:interval_42 :includes { :entity_619_0 :g2 :entity_447_0 } .
+:interval_42 :from 4.1291167474E10 ;
+      :to 4.1291167543E10 .
+
+
+:interval_43 :includes { :entity_804_0 :g2 :entity_939_0 } .
+:interval_43 :from 3.0460174912E10 ;
+      :to 3.0460174991E10 .
+
+
+:interval_44 :includes { :entity_284_0 :g2 :entity_165_0 } .
+:interval_44 :from 2.6701517058E10 ;
+      :to 2.6701517145E10 .
+
+
+:interval_45 :includes { :entity_353_0 :g2 :entity_809_0 } .
+:interval_45 :from 1.87126334E9 ;
+      :to 1.871263421E9 .
+
+
+:interval_46 :includes { :entity_981_0 :g2 :entity_823_0 } .
+:interval_46 :from 5.0393643214E10 ;
+      :to 5.0393643291E10 .
+
+
+:interval_47 :includes { :entity_682_0 :g2 :entity_806_0 } .
+:interval_47 :from 4.545558971E10 ;
+      :to 4.5455589794E10 .
+
+
+:interval_48 :includes { :entity_841_0 :g2 :entity_785_0 } .
+:interval_48 :from 4.1466371754E10 ;
+      :to 4.1466371878E10 .
+
+
+:interval_49 :includes { :entity_763_0 :g2 :entity_477_0 } .
+:interval_49 :from 1.7253640722E10 ;
+      :to 1.7253640783E10 .
+
+
+:interval_50 :includes { :entity_278_0 :g2 :entity_668_0 } .
+:interval_50 :from 8.37402037E8 ;
+      :to 8.37402114E8 .
+
+
+:interval_51 :includes { :entity_445_0 :g2 :entity_530_0 } .
+:interval_51 :from 4.4257666441E10 ;
+      :to 4.4257666515E10 .
+
+
+:interval_52 :includes { :entity_294_0 :g2 :entity_968_0 } .
+:interval_52 :from 2.4050525011E10 ;
+      :to 2.4050525115E10 .
+
+
+:interval_53 :includes { :entity_42_0 :g2 :entity_736_0 } .
+:interval_53 :from 2.9303699878E10 ;
+      :to 2.9303699945E10 .
+
+
+:interval_54 :includes { :entity_682_0 :g2 :entity_613_0 } .
+:interval_54 :from 5.1908754664E10 ;
+      :to 5.1908754738E10 .
+
+
+:interval_55 :includes { :entity_592_0 :g2 :entity_862_0 } .
+:interval_55 :from 1.8282537537E10 ;
+      :to 1.8282537628E10 .
+
+
+:interval_56 :includes { :entity_397_0 :g2 :entity_272_0 } .
+:interval_56 :from 5.3305653169E10 ;
+      :to 5.3305653254E10 .
+
+
+:interval_57 :includes { :entity_229_0 :g2 :entity_279_0 } .
+:interval_57 :from 5.2497988548E10 ;
+      :to 5.2497988631E10 .
+
+
+:interval_58 :includes { :entity_92_0 :g2 :entity_996_0 } .
+:interval_58 :from 5.0420387088E10 ;
+      :to 5.0420387182E10 .
+
+
+:interval_59 :includes { :entity_212_0 :g2 :entity_995_0 } .
+:interval_59 :from 2.4726007289E10 ;
+      :to 2.4726007361E10 .
+
+
+:interval_60 :includes { :entity_615_0 :g2 :entity_681_0 } .
+:interval_60 :from 4.7483377247E10 ;
+      :to 4.748337734E10 .
+
+
+:interval_61 :includes { :entity_559_0 :g2 :entity_814_0 } .
+:interval_61 :from 3.4198893258E10 ;
+      :to 3.4198893363E10 .
+
+
+:interval_62 :includes { :entity_99_0 :g2 :entity_753_0 } .
+:interval_62 :from 5.1631788675E10 ;
+      :to 5.1631788772E10 .
+
+
+:interval_63 :includes { :entity_161_0 :g2 :entity_437_0 } .
+:interval_63 :from 3.1897942407E10 ;
+      :to 3.1897942477E10 .
+
+
+:interval_64 :includes { :entity_142_0 :g2 :entity_580_0 } .
+:interval_64 :from 3.897580437E10 ;
+      :to 3.8975804453E10 .
+
+
+:interval_65 :includes { :entity_30_0 :g2 :entity_139_0 } .
+:interval_65 :from 2.2964344721E10 ;
+      :to 2.2964344816E10 .
+
+
+:interval_66 :includes { :entity_994_0 :g2 :entity_598_0 } .
+:interval_66 :from 5.6416553167E10 ;
+      :to 5.6416553228E10 .
+
+
+:interval_67 :includes { :entity_636_0 :g2 :entity_99_0 } .
+:interval_67 :from 2.5483729923E10 ;
+      :to 2.5483729989E10 .
+
+
+:interval_68 :includes { :entity_247_0 :g2 :entity_261_0 } .
+:interval_68 :from 4.3951550437E10 ;
+      :to 4.3951550551E10 .
+
+
+:interval_69 :includes { :entity_740_0 :g2 :entity_531_0 } .
+:interval_69 :from 1.6996451596E10 ;
+      :to 1.6996451674E10 .
+
+
+:interval_70 :includes { :entity_143_0 :g2 :entity_916_0 } .
+:interval_70 :from 3.398077478E10 ;
+      :to 3.3980774848E10 .
+
+
+:interval_71 :includes { :entity_388_0 :g2 :entity_850_0 } .
+:interval_71 :from 5.0696975834E10 ;
+      :to 5.0696975913E10 .
+
+
+:interval_72 :includes { :entity_517_0 :g2 :entity_36_0 } .
+:interval_72 :from 6.0656724075E10 ;
+      :to 6.0656724167E10 .
+
+
+:interval_73 :includes { :entity_336_0 :g2 :entity_188_0 } .
+:interval_73 :from 1.2677449363E10 ;
+      :to 1.2677449449E10 .
+
+
+:interval_74 :includes { :entity_516_0 :g2 :entity_42_0 } .
+:interval_74 :from 6.0018992466E10 ;
+      :to 6.0018992551E10 .
+
+
+:interval_75 :includes { :entity_931_0 :g2 :entity_286_0 } .
+:interval_75 :from 5.3387750322E10 ;
+      :to 5.3387750424E10 .
+
+
+:interval_76 :includes { :entity_704_0 :g2 :entity_823_0 } .
+:interval_76 :from 4.3230602455E10 ;
+      :to 4.3230602549E10 .
+
+
+:interval_77 :includes { :entity_697_0 :g2 :entity_2_0 } .
+:interval_77 :from 4.2266523062E10 ;
+      :to 4.2266523129E10 .
+
+
+:interval_78 :includes { :entity_322_0 :g2 :entity_463_0 } .
+:interval_78 :from 2.0366504832E10 ;
+      :to 2.036650491E10 .
+
+
+:interval_79 :includes { :entity_297_0 :g2 :entity_317_0 } .
+:interval_79 :from 5.2261679785E10 ;
+      :to 5.226167985E10 .
+
+
+:interval_80 :includes { :entity_268_0 :g2 :entity_611_0 } .
+:interval_80 :from 1.9896213069E10 ;
+      :to 1.9896213179E10 .
+
+
+:interval_81 :includes { :entity_377_0 :g2 :entity_65_0 } .
+:interval_81 :from 5.5782254857E10 ;
+      :to 5.5782254918E10 .
+
+
+:interval_82 :includes { :entity_454_0 :g2 :entity_373_0 } .
+:interval_82 :from 2.957691047E9 ;
+      :to 2.957691115E9 .
+
+
+:interval_83 :includes { :entity_762_0 :g2 :entity_16_0 } .
+:interval_83 :from 3.538113851E10 ;
+      :to 3.5381138582E10 .
+
+
+:interval_84 :includes { :entity_403_0 :g2 :entity_3_0 } .
+:interval_84 :from 3.0000020892E10 ;
+      :to 3.0000020969E10 .
+
+
+:interval_85 :includes { :entity_784_0 :g2 :entity_250_0 } .
+:interval_85 :from 5.6141310613E10 ;
+      :to 5.614131068E10 .
+
+
+:interval_86 :includes { :entity_781_0 :g2 :entity_323_0 } .
+:interval_86 :from 4.4291503741E10 ;
+      :to 4.4291503821E10 .
+
+
+:interval_87 :includes { :entity_50_0 :g2 :entity_848_0 } .
+:interval_87 :from 3.8759789484E10 ;
+      :to 3.8759789553E10 .
+
+
+:interval_89 :includes { :entity_279_0 :g3 :entity_229_0 } .
+:interval_89 :from 5.2497988556E10 ;
+      :to 5.2497988648E10 .
+
+
+:interval_90 :includes { :entity_862_0 :g3 :entity_592_0 } .
+:interval_90 :from 1.8282537531E10 ;
+      :to 1.8282537631E10 .
+
+
+:interval_91 :includes { :entity_373_0 :g3 :entity_454_0 } .
+:interval_91 :from 2.957691032E9 ;
+      :to 2.957691136E9 .
+
+
+:interval_92 :includes { :entity_188_0 :g3 :entity_336_0 } .
+:interval_92 :from 1.2677449363E10 ;
+      :to 1.2677449454E10 .
+
+
+:interval_93 :includes { :entity_768_0 :g3 :entity_676_0 } .
+:interval_93 :from 2.1017433044E10 ;
+      :to 2.1017433141E10 .
+
+
+:interval_94 :includes { :entity_823_0 :g3 :entity_704_0 } .
+:interval_94 :from 4.3230602444E10 ;
+      :to 4.3230602557E10 .
+
+
+:interval_95 :includes { :entity_337_0 :g3 :entity_831_0 } .
+:interval_95 :from 1.5089235889E10 ;
+      :to 1.5089235973E10 .
+
+
+:interval_96 :includes { :entity_139_0 :g3 :entity_30_0 } .
+:interval_96 :from 2.2964344717E10 ;
+      :to 2.2964344814E10 .
+
+
+:interval_97 :includes { :entity_773_0 :g3 :entity_510_0 } .
+:interval_97 :from 2.2981450514E10 ;
+      :to 2.2981450609E10 .
+
+
+:interval_98 :includes { :entity_272_0 :g3 :entity_397_0 } .
+:interval_98 :from 5.3305653184E10 ;
+      :to 5.3305653271E10 .
+
+
+:interval_99 :includes { :entity_736_0 :g3 :entity_42_0 } .
+:interval_99 :from 2.930369987E10 ;
+      :to 2.9303699949E10 .
+
+
+:interval_100 :includes { :entity_233_0 :g3 :entity_194_0 } .
+:interval_100 :from 3.147959386E10 ;
+      :to 3.1479593947E10 .
+
+
+:interval_101 :includes { :entity_438_0 :g3 :entity_854_0 } .
+:interval_101 :from 2.7831275794E10 ;
+      :to 2.7831275919E10 .
+
+
+:interval_102 :includes { :entity_524_0 :g3 :entity_847_0 } .
+:interval_102 :from 4.53671356E8 ;
+      :to 4.5367146E8 .
+
+
+:interval_103 :includes { :entity_468_0 :g3 :entity_642_0 } .
+:interval_103 :from 2.6808583387E10 ;
+      :to 2.6808583471E10 .
+
+
+:interval_104 :includes { :entity_323_0 :g3 :entity_781_0 } .
+:interval_104 :from 4.4291503736E10 ;
+      :to 4.4291503822E10 .
+
+
+:interval_105 :includes { :entity_995_0 :g3 :entity_212_0 } .
+:interval_105 :from 2.4726007293E10 ;
+      :to 2.4726007362E10 .
+
+
+:interval_106 :includes { :entity_53_0 :g3 :entity_880_0 } .
+:interval_106 :from 3.5209128863E10 ;
+      :to 3.5209128992E10 .
+
+
+:interval_107 :includes { :entity_261_0 :g3 :entity_177_0 } .
+:interval_107 :from 2.5961601089E10 ;
+      :to 2.5961601174E10 .
+
+
+:interval_108 :includes { :entity_900_0 :g3 :entity_445_0 } .
+:interval_108 :from 2.6567632976E10 ;
+      :to 2.656763309E10 .
+
+
+:interval_109 :includes { :entity_662_0 :g3 :entity_652_0 } .
+:interval_109 :from 4.360972179E9 ;
+      :to 4.360972239E9 .
+
+
+:interval_110 :includes { :entity_2_0 :g3 :entity_697_0 } .
+:interval_110 :from 4.2266523062E10 ;
+      :to 4.2266523162E10 .
+
+
+:interval_111 :includes { :entity_531_0 :g3 :entity_740_0 } .
+:interval_111 :from 1.6996451585E10 ;
+      :to 1.6996451675E10 .
+
+
+:interval_112 :includes { :entity_251_0 :g3 :entity_564_0 } .
+:interval_112 :from 1.2855731075E10 ;
+      :to 1.2855731161E10 .
+
+
+:interval_113 :includes { :entity_174_0 :g3 :entity_648_0 } .
+:interval_113 :from 2.9245340197E10 ;
+      :to 2.9245340297E10 .
+
+
+:interval_114 :includes { :entity_539_0 :g3 :entity_520_0 } .
+:interval_114 :from 4.2508814659E10 ;
+      :to 4.2508814761E10 .
+
+
+:interval_115 :includes { :entity_662_0 :g3 :entity_208_0 } .
+:interval_115 :from 5.8132816761E10 ;
+      :to 5.8132816857E10 .
+
+
+:interval_116 :includes { :entity_286_0 :g3 :entity_931_0 } .
+:interval_116 :from 5.3387750321E10 ;
+      :to 5.3387750433E10 .
+
+
+:interval_117 :includes { :entity_809_0 :g3 :entity_353_0 } .
+:interval_117 :from 1.871263322E9 ;
+      :to 1.871263434E9 .
+
+
+:interval_118 :includes { :entity_477_0 :g3 :entity_763_0 } .
+:interval_118 :from 1.7253640722E10 ;
+      :to 1.7253640794E10 .
+
+
+:interval_119 :includes { :entity_619_0 :g3 :entity_81_0 } .
+:interval_119 :from 7.651524681E9 ;
+      :to 7.65152482E9 .
+
+
+:interval_120 :includes { :entity_700_0 :g3 :entity_345_0 } .
+:interval_120 :from 4.7187767923E10 ;
+      :to 4.718776805E10 .
+
+
+:interval_121 :includes { :entity_579_0 :g3 :entity_417_0 } .
+:interval_121 :from 8.068434505E9 ;
+      :to 8.068434605E9 .
+
+
+:interval_122 :includes { :entity_327_0 :g3 :entity_352_0 } .
+:interval_122 :from 7.5179597E7 ;
+      :to 7.5179692E7 .
+
+
+:interval_123 :includes { :entity_135_0 :g3 :entity_895_0 } .
+:interval_123 :from 2.4950390925E10 ;
+      :to 2.4950391036E10 .
+
+
+:interval_125 :includes { :entity_579_0 :g4 :entity_417_0 } .
+:interval_125 :from 8.068434497E9 ;
+      :to 8.068434603E9 .
+
+
+:interval_126 :includes { :entity_233_0 :g4 :entity_194_0 } .
+:interval_126 :from 3.1479593861E10 ;
+      :to 3.1479593956E10 .
+
+
+:interval_127 :includes { :entity_337_0 :g4 :entity_831_0 } .
+:interval_127 :from 1.5089235893E10 ;
+      :to 1.5089235968E10 .
+
+
+:interval_128 :includes { :entity_251_0 :g4 :entity_564_0 } .
+:interval_128 :from 1.2855731062E10 ;
+      :to 1.285573116E10 .
+
+
+:interval_129 :includes { :entity_139_0 :g4 :entity_30_0 } .
+:interval_129 :from 2.2964344722E10 ;
+      :to 2.2964344813E10 .
+
+
+:interval_130 :includes { :entity_373_0 :g4 :entity_454_0 } .
+:interval_130 :from 2.957691043E9 ;
+      :to 2.957691134E9 .
+
+
+:interval_131 :includes { :entity_261_0 :g4 :entity_177_0 } .
+:interval_131 :from 2.596160109E10 ;
+      :to 2.5961601181E10 .
+
+
+:interval_132 :includes { :entity_174_0 :g4 :entity_648_0 } .
+:interval_132 :from 2.9245340204E10 ;
+      :to 2.9245340294E10 .
+
+
+:interval_133 :includes { :entity_809_0 :g4 :entity_353_0 } .
+:interval_133 :from 1.871263333E9 ;
+      :to 1.871263436E9 .
+
+
+:interval_134 :includes { :entity_188_0 :g4 :entity_336_0 } .
+:interval_134 :from 1.2677449362E10 ;
+      :to 1.2677449457E10 .
+
+
+:interval_135 :includes { :entity_995_0 :g4 :entity_212_0 } .
+:interval_135 :from 2.4726007294E10 ;
+      :to 2.4726007367E10 .
+
+
+:interval_136 :includes { :entity_279_0 :g4 :entity_229_0 } .
+:interval_136 :from 5.2497988557E10 ;
+      :to 5.2497988652E10 .
+
+
+:interval_137 :includes { :entity_286_0 :g4 :entity_931_0 } .
+:interval_137 :from 5.3387750325E10 ;
+      :to 5.3387750435E10 .
+
+
+:interval_138 :includes { :entity_768_0 :g4 :entity_676_0 } .
+:interval_138 :from 2.1017433035E10 ;
+      :to 2.1017433145E10 .
+
+
+:interval_139 :includes { :entity_477_0 :g4 :entity_763_0 } .
+:interval_139 :from 1.7253640717E10 ;
+      :to 1.7253640806E10 .
+
+
+:interval_140 :includes { :entity_862_0 :g4 :entity_592_0 } .
+:interval_140 :from 1.8282537534E10 ;
+      :to 1.8282537636E10 .
+
+
+:interval_141 :includes { :entity_823_0 :g4 :entity_704_0 } .
+:interval_141 :from 4.3230602458E10 ;
+      :to 4.3230602551E10 .
+
+
+:interval_142 :includes { :entity_323_0 :g4 :entity_781_0 } .
+:interval_142 :from 4.4291503732E10 ;
+      :to 4.4291503822E10 .
+
+
+:interval_143 :includes { :entity_524_0 :g4 :entity_847_0 } .
+:interval_143 :from 4.53671355E8 ;
+      :to 4.53671456E8 .
+
+
+:interval_144 :includes { :entity_272_0 :g4 :entity_397_0 } .
+:interval_144 :from 5.3305653176E10 ;
+      :to 5.330565327E10 .
+
+
+:interval_145 :includes { :entity_2_0 :g4 :entity_697_0 } .
+:interval_145 :from 4.2266523058E10 ;
+      :to 4.2266523163E10 .
+
+
+:interval_146 :includes { :entity_773_0 :g4 :entity_510_0 } .
+:interval_146 :from 2.2981450513E10 ;
+      :to 2.2981450601E10 .
+
+
+:interval_147 :includes { :entity_531_0 :g4 :entity_740_0 } .
+:interval_147 :from 1.6996451592E10 ;
+      :to 1.6996451681E10 .
+
+
+:interval_148 :includes { :entity_662_0 :g4 :entity_652_0 } .
+:interval_148 :from 4.360972179E9 ;
+      :to 4.36097224E9 .
+
+
+:interval_149 :includes { :entity_327_0 :g4 :entity_352_0 } .
+:interval_149 :from 7.5179598E7 ;
+      :to 7.5179698E7 .
+
+
+:interval_150 :includes { :entity_662_0 :g4 :entity_208_0 } .
+:interval_150 :from 5.8132816762E10 ;
+      :to 5.8132816852E10 .
+
+
+:interval_151 :includes { :entity_135_0 :g4 :entity_895_0 } .
+:interval_151 :from 2.4950390922E10 ;
+      :to 2.4950391035E10 .
+
+
+:interval_152 :includes { :entity_736_0 :g4 :entity_42_0 } .
+:interval_152 :from 2.9303699877E10 ;
+      :to 2.9303699964E10 .
+
+
+:interval_153 :includes { :entity_619_0 :g4 :entity_81_0 } .
+:interval_153 :from 7.651524685E9 ;
+      :to 7.65152482E9 .
+
+
+:interval_154 :includes { :entity_700_0 :g4 :entity_345_0 } .
+:interval_154 :from 4.718776794E10 ;
+      :to 4.7187768041E10 .
+
+
+:interval_155 :includes { :entity_468_0 :g4 :entity_642_0 } .
+:interval_155 :from 2.6808583381E10 ;
+      :to 2.680858346E10 .
+
+
+:interval_156 :includes { :entity_900_0 :g4 :entity_445_0 } .
+:interval_156 :from 2.656763298E10 ;
+      :to 2.6567633094E10 .
+
+
+:interval_157 :includes { :entity_53_0 :g4 :entity_880_0 } .
+:interval_157 :from 3.5209128864E10 ;
+      :to 3.5209128988E10 .
+
+
+:interval_158 :includes { :entity_539_0 :g4 :entity_520_0 } .
+:interval_158 :from 4.2508814652E10 ;
+      :to 4.2508814779E10 .
+
+
+:interval_159 :includes { :entity_438_0 :g4 :entity_854_0 } .
+:interval_159 :from 2.7831275783E10 ;
+      :to 2.7831275917E10 .
+
+
+
+# Rule 1: g5(N0,N1) :- Diamondplus[0,3] g9(N0,N1).
+       {
+       
+        ?interval1 :includes { ?N0 :g9 ?N1 } .
+        ?interval1 :from ?start1 .
+        ?interval1 :to ?end1 .
+        (?start1 3) math:difference ?start1_star .
+        (?end1 0) math:difference ?end1_star .
+       
+        ( ?start1_star ) math:max ?start .
+        ( ?end1_star ) math:min ?end .
+       
+        (?end ?start) math:difference ?diff.
+        ?diff math:notLessThan 0 .
+       
+       }
+=>
+{
+ ?newInterval :includes { ?N0 :g5 ?N1 } ;
+ :from ?start ;
+ :to ?end .
+} .
+
+# Rule 2: g6(N0,N1) :- g9(N0,N1).
+       {
+        ?interval1 :includes { ?N0 :g9 ?N1 } .
+       }
+=>
+{
+ ?interval1 :includes { ?N0 :g6 ?N1 } .
+} .
+
+# Rule 3: g7(N0,N1) :- g3(N0,N1), g4(N0,N1).
+       {
+       
+        ?interval1 :includes { ?N0 :g3 ?N1 } .
+        ?interval1 :from ?start1 .
+        ?interval1 :to ?end1 .
+        (?start1 0) math:difference ?start1_star .
+        (?end1 0) math:difference ?end1_star .
+       
+        ?interval2 :includes { ?N0 :g4 ?N1 } .
+        ?interval2 :from ?start2 .
+        ?interval2 :to ?end2 .
+        (?start2 0) math:difference ?start2_star .
+        (?end2 0) math:difference ?end2_star .
+       
+        ( ?start1_star ?start2_star ) math:max ?start .
+        ( ?end1_star ?end2_star ) math:min ?end .
+       
+        (?end ?start) math:difference ?diff.
+        ?diff math:notLessThan 0 .
+       
+       }
+=>
+{
+ ?newInterval :includes { ?N0 :g7 ?N1 } ;
+ :from ?start ;
+ :to ?end .
+} .
+
+# Rule 4: g8(N0,N1) :- g1(N0,N1).
+       {
+        ?interval1 :includes { ?N0 :g1 ?N1 } .
+       }
+=>
+{
+ ?interval1 :includes { ?N0 :g8 ?N1 } .
+} .
+
+# Rule 5: g8(N0,N1) :- g7(N0,N1).
+       {
+        ?interval1 :includes { ?N0 :g7 ?N1 } .
+       }
+=>
+{
+ ?interval1 :includes { ?N0 :g8 ?N1 } .
+} .
+
+# Rule 6: g9(N0,N1) :- g11(N1,N0).
+       {
+        ?interval1 :includes { ?N1 :g11 ?N0 } .
+       }
+=>
+{
+ ?interval1 :includes { ?N0 :g9 ?N1 } .
+} .
+
+# Rule 7: g9(N0,N1) :- g8(N1,N0).
+       {
+        ?interval1 :includes { ?N1 :g8 ?N0 } .
+       }
+=>
+{
+ ?interval1 :includes { ?N0 :g9 ?N1 } .
+} .
+
+# Rule 8: g11(N0,N1) :- Boxminus[1,3] g2(N1,N0).
+       {
+       
+        ?interval1 :includes { ?N1 :g2 ?N0 } .
+        ?interval1 :from ?start1 .
+        ?interval1 :to ?end1 .
+        (?start1 3) math:sum ?start1_star .
+        (?end1 1) math:sum ?end1_star .
+       
+        ( ?start1_star ) math:max ?start .
+        ( ?end1_star ) math:min ?end .
+       
+        (?end ?start) math:difference ?diff.
+        ?diff math:notLessThan 0 .
+       
+       }
+=>
+{
+ ?newInterval :includes { ?N0 :g11 ?N1 } ;
+ :from ?start ;
+ :to ?end .
+} .
+
+# Coalescing rule for predicate g3
+       {
+       # first interval
+       ?interval1 :includes { ?s :g3 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g3 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g3 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g6
+       {
+       # first interval
+       ?interval1 :includes { ?s :g6 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g6 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g6 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g7
+       {
+       # first interval
+       ?interval1 :includes { ?s :g7 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g7 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g7 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g8
+       {
+       # first interval
+       ?interval1 :includes { ?s :g8 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g8 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g8 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g1
+       {
+       # first interval
+       ?interval1 :includes { ?s :g1 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g1 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g1 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g11
+       {
+       # first interval
+       ?interval1 :includes { ?s :g11 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g11 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g11 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g5
+       {
+       # first interval
+       ?interval1 :includes { ?s :g5 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g5 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g5 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g2
+       {
+       # first interval
+       ?interval1 :includes { ?s :g2 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g2 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g2 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g4
+       {
+       # first interval
+       ?interval1 :includes { ?s :g4 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g4 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g4 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .
+
+# Coalescing rule for predicate g9
+       {
+       # first interval
+       ?interval1 :includes { ?s :g9 ?o } .
+       ?interval1 :from ?start1;
+       :to ?end1 .
+
+       # second interval
+       ?interval2 :includes { ?s :g9 ?o } .
+       ?interval2 :from ?start2 ;
+       :to ?end2 .
+
+       # conditions
+       (?start1 ?start2) math:max ?start .
+       (?end1 ?end2) math:min ?end . 
+
+       (?end ?start) math:difference  ?diff .
+       ?diff math:graterThan 0 .
+       }
+=>
+{
+?newInterval :includes { ?s :g9 ?o } .
+?newInterval :from ?start ;
+:to ?end .
+} .

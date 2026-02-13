@@ -1,0 +1,120 @@
+
+#!/usr/bin/env bash
+set -euo pipefail
+
+# --- Paths ---
+BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+DATA_DIR="$BASE_DIR/data-and-programs"
+OUT_DIR="$HOME/eye-reasoner/eye/mvn_test/output"
+mkdir -p "$OUT_DIR"
+
+# --- Locate EYE binary ---
+EYE_BIN="$(command -v eye || true)"
+if [[ -z "$EYE_BIN" ]]; then
+  echo "ERROR: 'eye' command not found in PATH. Please install/ensure EYE is available." >&2
+  exit 1
+fi
+
+# --- EYE flags ---
+# Removed --quiet so output is shown.
+# You can toggle verbosity with VERBOSE_EYE=1 to add --trace.
+EYE_FLAGS=(--nope --pass-only-new)
+if [[ "${VERBOSE_EYE:-0}" == "1" ]]; then
+  EYE_FLAGS+=(--trace)
+fi
+
+# ------------------------------------------------------------
+# WARM-UP (dataset size 10, 5 runs)
+# ------------------------------------------------------------
+LABEL_WARMUP="10"
+REL_PROG_10="./data-and-programs/${LABEL_WARMUP}/data_and_rules_${LABEL_WARMUP}.n3"
+ABS_PROG_10="$DATA_DIR/${LABEL_WARMUP}/data_and_rules_${LABEL_WARMUP}.n3"
+WARMUP_CSV="$OUT_DIR/warmup_eye_${LABEL_WARMUP}_results.csv"
+WARMUP_FACTS="$OUT_DIR/eye_${LABEL_WARMUP}_facts.txt"
+
+if [[ ! -f "$ABS_PROG_10" ]]; then
+  echo "ERROR: Program file not found: $ABS_PROG_10" >&2
+  exit 1
+fi
+
+echo "Warm-up EYE_${LABEL_WARMUP}"
+# echo "Run,TotalSeconds,TotalMilliseconds" > "$WARMUP_CSV"
+
+pushd "$BASE_DIR" > /dev/null
+for i in $(seq 1 5); do
+  echo "Run $i (warm-up): executing $REL_PROG_10"
+  start_ns=$(date +%s%N)
+
+  # Show output on console and save it
+  "$EYE_BIN" "${EYE_FLAGS[@]}" "$REL_PROG_10" | tee "$WARMUP_FACTS"
+
+  end_ns=$(date +%s%N)
+
+  # Count lines printed (you can refine this if needed)
+  fact_count=$(wc -l < "$WARMUP_FACTS")
+  echo "Number of lines printed: $fact_count"
+
+  dur_ns=$(( end_ns - start_ns ))
+  dur_ms=$(( dur_ns / 1000000 ))
+  secs_str=$(printf "%d.%03d" $(( dur_ms / 1000 )) $(( dur_ms % 1000 )))
+  # echo "$i,$secs_str,$dur_ms" >> "$WARMUP_CSV"
+done
+popd > /dev/null
+
+echo "Warmed up"
+
+# ------------------------------------------------------------
+# EXPERIMENTS (datasets: 10, 50, 10^2, 500, 10^3, 10^4, 10^5; 5 runs each)
+# ------------------------------------------------------------
+echo "Started experiments"
+
+# Uncomment/adjust as needed:
+# labels=( "10" "50" "10^2" "500")
+labels=( "500" )
+# labels=( "10^3")
+# labels=( "10^4")
+# labels=( "10" "50" "10^2" "500" "10^3" "10^4" )
+
+for label in "${labels[@]}"; do
+  rel_prog="./data-and-programs/${label}/data_and_rules_${label}.n3"
+  abs_prog="$DATA_DIR/${label}/data_and_rules_${label}.n3"
+  out_csv="$OUT_DIR/eye_${label}_n5.csv"
+  facts_log="$OUT_DIR/eye_${label}_facts.txt"
+
+  if [[ ! -f "$abs_prog" ]]; then
+    echo "WARNING: Program not found, skipping: $abs_prog" >&2
+    continue
+  fi
+
+  echo "----------------------------------------"
+  echo "Running data_and_rules_${label}.n3  ->  $(basename "$out_csv")"
+  echo "Run,TotalSeconds,TotalMilliseconds,FormattedTime" > "$out_csv"
+
+  pushd "$BASE_DIR" > /dev/null
+  for i in $(seq 1 5); do
+    echo "$i"
+    start_ns=$(date +%s%N)
+
+    "$EYE_BIN" "${EYE_FLAGS[@]}" "$rel_prog" > "$facts_log" 2>&1
+
+    end_ns=$(date +%s%N)
+
+    fact_count=$(wc -l < "$facts_log")
+    echo "Number of lines (facts/log lines, $label run $i): $fact_count"
+
+    dur_ns=$(( end_ns - start_ns ))
+    dur_ms=$(( dur_ns / 1000000 ))
+    dur_s=$(printf "%d.%03d" $(( dur_ms / 1000 )) $(( dur_ms % 1000 )))
+
+    hours=$(( dur_ms / 3600000 ))
+    mins=$(( (dur_ms % 3600000) / 60000 ))
+    secs=$(( (dur_ms % 60000) / 1000 ))
+    millis=$(( dur_ms % 1000 ))
+    formatted=$(printf "%02d:%02d:%02d.%03d" "$hours" "$mins" "$secs" "$millis")
+
+    echo "$i,$dur_s,$dur_ms,$formatted" >> "$out_csv"
+  done
+  popd > /dev/null
+
+  echo "Finished running experiments $label"
+done

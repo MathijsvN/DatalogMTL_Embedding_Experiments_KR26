@@ -1,0 +1,107 @@
+
+#!/usr/bin/env bash
+set -euo pipefail
+
+# --- Paths ---
+BASE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+DATA_DIR="$BASE_DIR/data-and-programs"
+OUT_DIR="$HOME/eyelet/mvn_tests/output"
+mkdir -p "$OUT_DIR"
+
+# --- Locate Eyelet binary (relative to script dir) ---
+EYELET_BIN="$BASE_DIR/../eyelet-swipl"
+if [[ ! -x "$EYELET_BIN" ]]; then
+  echo "ERROR: Eyelet binary not found or not executable at: $EYELET_BIN" >&2
+  echo "Expected relative to script directory: $BASE_DIR/../eyelet-swipl" >&2
+  exit 1
+fi
+
+# ------------------------------------------------------------
+# WARM-UP (dataset size 10, 5 runs)
+# ------------------------------------------------------------
+LABEL_WARMUP="10"
+REL_PROG_10="./data-and-programs/${LABEL_WARMUP}/data_and_rules_${LABEL_WARMUP}.pl"
+ABS_PROG_10="$DATA_DIR/${LABEL_WARMUP}/data_and_rules_${LABEL_WARMUP}.pl"
+WARMUP_CSV="$OUT_DIR/warmup_eyelet_10_results.csv"
+
+if [[ ! -f "$ABS_PROG_10" ]]; then
+  echo "ERROR: Program file not found: $ABS_PROG_10" >&2
+  exit 1
+fi
+
+echo "Warm-up Eyelet_${LABEL_WARMUP}"
+# echo "Run,TotalSeconds,TotalMilliseconds" > "$WARMUP_CSV"
+
+# Ensure we execute with BASE_DIR as working dir so relative paths match the required command
+pushd "$BASE_DIR" > /dev/null
+for i in $(seq 1 5); do
+  echo "$i"
+  start_ns=$(date +%s%N)
+
+  # Run Eyelet and print output (also save to log)
+  
+    "$EYELET_BIN" "$REL_PROG_10" > "$OUT_DIR/eyelet_${LABEL_WARMUP}_facts.txt" 2>&1
+    fact_count=$(wc -l < "$OUT_DIR/eyelet_${LABEL_WARMUP}_facts.txt")
+    echo "Number of facts: $fact_count"
+
+  end_ns=$(date +%s%N)
+
+  dur_ns=$(( end_ns - start_ns ))
+  dur_ms=$(( dur_ns / 1000000 ))
+  secs_str=$(printf "%d.%03d" $(( dur_ms / 1000 )) $(( dur_ms % 1000 )))
+#   echo "$i,$secs_str,$dur_ms" >> "$WARMUP_CSV"
+done
+popd > /dev/null
+
+echo "Warmed up on Eyelet_${LABEL_WARMUP}"
+
+# ------------------------------------------------------------
+# EXPERIMENTS (datasets: 10, 50, 10^2, 500, 10^3, 10^4, 10^5; 5 runs each)
+# ------------------------------------------------------------
+echo "Started experiments"
+
+# labels=( "10" "50" )
+# labels=( "10" "50" "10^2" "500" "10^3" "10^4" )
+labels=( "10^5" )
+
+for label in "${labels[@]}"; do
+  rel_prog="./data-and-programs/${label}/data_and_rules_${label}.pl"
+  abs_prog="$DATA_DIR/${label}/data_and_rules_${label}.pl"
+  out_csv="$OUT_DIR/eyelet_${label}_n5.csv"
+
+  if [[ ! -f "$abs_prog" ]]; then
+    echo "WARNING: Program not found, skipping: $abs_prog" >&2
+    continue
+  fi
+
+  echo "----------------------------------------"
+  echo "Running data_and_rules_${label}.pl  ->  $(basename "$out_csv")"
+  echo "Run,TotalSeconds,TotalMilliseconds,FormattedTime" > "$out_csv"
+
+  pushd "$BASE_DIR" > /dev/null
+  for i in $(seq 1 5); do
+    echo "$i"
+    start_ns=$(date +%s%N)
+    "$EYELET_BIN" "$rel_prog" > "$OUT_DIR/eyelet_${label}_facts.txt" 2>&1
+    end_ns=$(date +%s%N)
+
+    fact_count=$(wc -l < "$OUT_DIR/eyelet_${label}_facts.txt")
+    echo "Number of facts: $label run $i): $fact_count"
+
+    dur_ns=$(( end_ns - start_ns ))
+    dur_ms=$(( dur_ns / 1000000 ))
+    dur_s=$(printf "%d.%03d" $(( dur_ms / 1000 )) $(( dur_ms % 1000 )))
+
+    hours=$    hours=$(( dur_ms / 3600000 ))
+    mins=$(( (dur_ms % 3600000) / 60000 ))
+    secs=$(( (dur_ms % 60000) / 1000 ))
+    millis=$(( dur_ms % 1000 ))
+    formatted=$(printf "%02d:%02d:%02d.%03d" "$hours" "$mins" "$secs" "$millis")
+
+    echo "$i,$dur_s,$dur_ms,$formatted" >> "$out_csv"
+  done
+  popd > /dev/null
+
+  echo "Finished running experiments $label"
+done
+
